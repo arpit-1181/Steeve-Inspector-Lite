@@ -43,6 +43,22 @@
 
 ---
 
+## 🛡️ Security, Privacy & VirusTotal Verification
+
+* **Official VirusTotal Scan Report:** [View Live Scan Results (SHA-256 Verified)](https://www.virustotal.com/gui/file/c55504d0bb4504e1dda8c340eaa74552b4a2c181c8e8222d44d9cee5f31fc291/detection)
+* **APK SHA-256 Checksum:** `c55504d0bb4504e1dda8c340eaa74552b4a2c181c8e8222d44d9cee5f31fc291` *(matches the official `Steeve-Inspector-Lite_v1.2.apk` asset in Releases)*
+* **100% Offline & Private:** Steeve Inspector Lite requires **no login**, collects **zero personal or device data**, contains **no tracking SDKs**, and works **100% offline**.
+* **Permissions Used:** Only requests **Storage / All Files Access** (`MANAGE_EXTERNAL_STORAGE` / `READ_EXTERNAL_STORAGE`) so you can select and inspect your local Minecraft Bedrock `worlds` folder (`games/com.mojang/minecraftWorlds`).
+* **Closed-Source Notice:** Source code is kept private solely to protect original work and prevent unauthorized clones or paid re-uploads (see [Terms of Use](#-terms-of-use--notice)).
+
+### 🔍 Why 3 Antivirus Scanners Show Generic Heuristic Alerts (False Positives)
+Over **60+ major security engines** (including Kaspersky, Avast, Bitdefender Core, ESET, McAfee, and Malwarebytes) mark this APK **100% Clean / Undetected**. The 3 generic alerts shown on VirusTotal are known technical false positives common to indie Android/Sketchware Minecraft tools:
+
+1. **`BitDefenderFalx — Android.Riskware.TestKey.rA`:** Appears because this Lite build was signed using Sketchware's standard Android `testkey` certificate rather than a commercial Play Store signing key. It is a signature warning, not malware.
+2. **`Google — Detected`:** Automated generic flag triggered on sideloaded APKs compiled with Sketchware's standard Android build template and legacy external storage flags (`requestLegacyExternalStorage`) needed to access Minecraft world folders on Android.
+3. **`Ikarus — Trojan.AndroidOS.Killfiles`:** Generic heuristic trigger caused by standard Java file-deletion/modification APIs (`java.io.File.delete()` / `RandomAccessFile`), which are legitimately required by the app's **Chunk Map → Unload Chunk** feature to remove or update `.ldb` chunk entries inside your selected Minecraft world folder.
+
+
 ## ✨ Features in Lite Version (v1.2)
 
 * **Chunk Map:** View your world's 2D chunk map with **Select** and **Unload** chunk options to save storage and explore your world.
