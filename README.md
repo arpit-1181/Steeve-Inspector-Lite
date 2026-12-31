@@ -9,11 +9,6 @@
   ⭐ <em>If you find this app helpful, please give this repository a Star!</em>
 </p>
 
-<p align="center">
-  <a href="../../releases/latest">
-    <img src="https://shields.io" alt="Download APK" />
-  </a>
-</p>
 
 ---
 
@@ -42,6 +37,13 @@
 </p>
 
 ---
+
+## 📖 Full Technical Documentation
+
+Want to see how **Steeve Inspector Lite** works under the hood (Pure-Java LevelDB & NBT engines, 1.18+ seed/biome math, supported data formats, and permissions)?
+
+👉 **[Read Detailed Technical Documentation (`Detailed_documentation.md`)](Detailed_documentation.md)**
+
 
 ## 🛡️ Security, Privacy & VirusTotal Verification
 
